@@ -1,0 +1,189 @@
+county,year,poverty_rate,split
+Mombasa,2019,27.6,train
+Kwale,2019,41.6,train
+Kilifi,2019,44.3,train
+Tana River,2019,61.7,train
+Lamu,2019,31.0,train
+Taita/Taveta,2019,34.4,train
+Garissa,2019,64.7,train
+Wajir,2019,56.2,train
+Mandera,2019,69.5,train
+Marsabit,2019,55.9,train
+Isiolo,2019,50.1,train
+Meru,2019,17.2,train
+Tharaka-Nithi,2019,18.8,train
+Embu,2019,21.8,train
+Kitui,2019,44.4,train
+Machakos,2019,22.4,train
+Makueni,2019,38.1,train
+Nyandarua,2019,25.4,train
+Nyeri,2019,12.8,train
+Kirinyaga,2019,15.9,train
+Murang'a,2019,19.7,train
+Kiambu,2019,17.8,train
+Turkana,2019,81.3,train
+West Pokot,2019,57.7,train
+Samburu,2019,71.3,train
+Trans Nzoia,2019,34.9,train
+Uasin Gishu,2019,38.8,train
+Elgeyo/Marakwet,2019,37.5,train
+Nandi,2019,35.4,train
+Baringo,2019,37.8,train
+Laikipia,2019,30.6,train
+Nakuru,2019,29.1,train
+Narok,2019,19.7,train
+Kajiado,2019,39.9,train
+Kericho,2019,36.7,train
+Bomet,2019,42.8,train
+Kakamega,2019,36.3,train
+Vihiga,2019,46.5,train
+Bungoma,2019,34.9,train
+Busia,2019,58.7,train
+Siaya,2019,23.7,train
+Kisumu,2019,34.7,train
+Homa Bay,2019,29.6,train
+Migori,2019,36.3,train
+Kisii,2019,41.1,train
+Nyamira,2019,34.5,train
+Nairobi City,2019,10.2,train
+Mombasa,2020,40.1,train
+Kwale,2020,53.1,train
+Kilifi,2020,53.3,train
+Tana River,2020,65.4,train
+Lamu,2020,44.3,train
+Taita/Taveta,2020,35.8,train
+Garissa,2020,69.1,train
+Wajir,2020,71.2,train
+Mandera,2020,73.7,train
+Marsabit,2020,75.7,train
+Isiolo,2020,53.8,train
+Meru,2020,30.9,train
+Tharaka-Nithi,2020,40.1,train
+Embu,2020,39.1,train
+Kitui,2020,65.0,train
+Machakos,2020,35.0,train
+Makueni,2020,45.8,train
+Nyandarua,2020,32.5,train
+Nyeri,2020,33.1,train
+Kirinyaga,2020,21.1,train
+Murang'a,2020,35.1,train
+Kiambu,2020,26.7,train
+Turkana,2020,80.6,train
+West Pokot,2020,67.8,train
+Samburu,2020,72.2,train
+Trans Nzoia,2020,46.4,train
+Uasin Gishu,2020,40.3,train
+Elgeyo/Marakwet,2020,47.4,train
+Nandi,2020,37.7,train
+Baringo,2020,56.7,train
+Laikipia,2020,32.8,train
+Nakuru,2020,39.4,train
+Narok,2020,27.3,train
+Kajiado,2020,41.0,train
+Kericho,2020,45.0,train
+Bomet,2020,45.7,train
+Kakamega,2020,44.3,train
+Vihiga,2020,50.7,train
+Bungoma,2020,44.3,train
+Busia,2020,61.4,train
+Siaya,2020,39.8,train
+Kisumu,2020,35.7,train
+Homa Bay,2020,30.5,train
+Migori,2020,45.3,train
+Kisii,2020,43.9,train
+Nyamira,2020,42.6,train
+Nairobi City,2020,25.7,train
+Mombasa,2021,31.8,validation
+Kwale,2021,50.5,validation
+Kilifi,2021,49.2,validation
+Tana River,2021,67.8,validation
+Lamu,2021,35.1,validation
+Taita/Taveta,2021,33.9,validation
+Garissa,2021,68.3,validation
+Wajir,2021,66.3,validation
+Mandera,2021,71.9,validation
+Marsabit,2021,65.9,validation
+Isiolo,2021,53.9,validation
+Meru,2021,26.3,validation
+Tharaka-Nithi,2021,28.1,validation
+Embu,2021,28.7,validation
+Kitui,2021,55.2,validation
+Machakos,2021,35.6,validation
+Makueni,2021,39.7,validation
+Nyandarua,2021,32.0,validation
+Nyeri,2021,26.4,validation
+Kirinyaga,2021,19.3,validation
+Murang'a,2021,26.7,validation
+Kiambu,2021,20.5,validation
+Turkana,2021,77.7,validation
+West Pokot,2021,61.4,validation
+Samburu,2021,66.2,validation
+Trans Nzoia,2021,36.3,validation
+Uasin Gishu,2021,40.4,validation
+Elgeyo/Marakwet,2021,47.3,validation
+Nandi,2021,35.7,validation
+Baringo,2021,47.5,validation
+Laikipia,2021,34.8,validation
+Nakuru,2021,39.4,validation
+Narok,2021,21.9,validation
+Kajiado,2021,39.2,validation
+Kericho,2021,39.8,validation
+Bomet,2021,45.4,validation
+Kakamega,2021,39.6,validation
+Vihiga,2021,48.8,validation
+Bungoma,2021,43.9,validation
+Busia,2021,58.3,validation
+Siaya,2021,34.2,validation
+Kisumu,2021,36.3,validation
+Homa Bay,2021,26.6,validation
+Migori,2021,48.0,validation
+Kisii,2021,37.2,validation
+Nyamira,2021,34.7,validation
+Nairobi City,2021,16.5,validation
+Mombasa,2022,27.0,test
+Kwale,2022,51.1,test
+Kilifi,2022,53.0,test
+Tana River,2022,66.7,test
+Lamu,2022,35.6,test
+Taita/Taveta,2022,39.3,test
+Garissa,2022,67.8,test
+Wajir,2022,64.7,test
+Mandera,2022,72.9,test
+Marsabit,2022,66.1,test
+Isiolo,2022,55.6,test
+Meru,2022,34.1,test
+Tharaka-Nithi,2022,36.1,test
+Embu,2022,24.3,test
+Kitui,2022,58.3,test
+Machakos,2022,38.3,test
+Makueni,2022,44.7,test
+Nyandarua,2022,34.5,test
+Nyeri,2022,26.0,test
+Kirinyaga,2022,23.1,test
+Murang'a,2022,30.1,test
+Kiambu,2022,19.9,test
+Turkana,2022,82.7,test
+West Pokot,2022,60.1,test
+Samburu,2022,71.9,test
+Trans Nzoia,2022,37.3,test
+Uasin Gishu,2022,39.9,test
+Elgeyo/Marakwet,2022,53.0,test
+Nandi,2022,39.1,test
+Baringo,2022,46.9,test
+Laikipia,2022,38.0,test
+Nakuru,2022,38.2,test
+Narok,2022,26.2,test
+Kajiado,2022,37.3,test
+Kericho,2022,47.8,test
+Bomet,2022,47.1,test
+Kakamega,2022,38.2,test
+Vihiga,2022,47.9,test
+Bungoma,2022,49.2,test
+Busia,2022,52.7,test
+Siaya,2022,38.3,test
+Kisumu,2022,39.0,test
+Homa Bay,2022,28.2,test
+Migori,2022,45.7,test
+Kisii,2022,32.9,test
+Nyamira,2022,38.8,test
+Nairobi City,2022,16.5,test
